@@ -13,11 +13,11 @@
     {
       "id": "privacy",
       "title": "Privacy Policy",
-      "version": "v2026-12-13-1",
-      "effectiveDate": "2026-12-13T09:00:00Z",
-      "url": "https://raw.githubusercontent.com/prxmity/legal/main/privacy/v2026-12-13-1/{{locale}}.md",
-      "previousUrl": "https://raw.githubusercontent.com/prxmity/legal/main/privacy/v2026-12-03-1/{{locale}}.md",
-      "previousVersion": "v2026-12-03-1",
+      "version": "v2026-12-19-1",
+      "effectiveDate": "2026-12-19T09:00:00Z",
+      "url": "https://raw.githubusercontent.com/prxmity/legal/main/privacy/v2026-12-19-1/{{locale}}.md",
+      "previousUrl": "https://raw.githubusercontent.com/prxmity/legal/main/privacy/v2026-12-13-1/{{locale}}.md",
+      "previousVersion": "v2026-12-13-1",
       "requiresReAcceptance": true
     },
     {
